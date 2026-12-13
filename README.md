@@ -253,5 +253,3 @@ Career-transitioning front-end developer with a background in education, communi
 ## Licence
 
 This project is currently provided for portfolio and demonstration purposes.
-
-Before adding an open-source licence, confirm that you are comfortable allowing other people to copy, modify and redistribute the code.
